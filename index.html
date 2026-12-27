@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brocode — Your local coding agent</title>
+  <meta name="description" content="Brocode — Your local coding agent. AI-powered coding assistant that runs on your own hardware. No cloud, no compromises.">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+          <rect width="256" height="256" rx="56" fill="#17181C"/>
+          <path d="M60 58h136a20 20 0 0 1 20 20v82a20 20 0 0 1-20 20h-66l-40 34v-34H60a20 20 0 0 1-20-20V78a20 20 0 0 1 20-20z" fill="#F5B83D"/>
+          <path d="M84 94l28 25-28 25" fill="none" stroke="#17181C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M130 146h42" stroke="#17181C" stroke-width="17" stroke-linecap="round"/>
+        </svg>
+        <span>Brocode</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#screenshots">Preview</a>
+        <a href="#faq">FAQ</a>
+        <a href="#start" class="nav-cta">Download</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          v0.4.0 — Now Available
+        </div>
+        <h1 class="hero-title">
+          Code faster with<br>
+          <span class="hero-accent">Brocode.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Your local coding agent. Plan changes, approve edits, and debug visually — no cloud, no compromises.
+        </p>
+        <div class="hero-actions">
+          <a href="#start" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary">
+            Learn More
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="15 16 19 12 15 8"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-tech">
+          <div class="hero-tech-icons">
+            <span class="tech-tag">Qwen4</span>
+            <span class="tech-tag">Qwen3.6</span>
+            <span class="tech-tag">gpt-oss</span>
+            <span class="tech-tag">Gemma 4</span>
+            <span class="tech-tag">and more</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-window">
+          <div class="hero-window-header">
+            <span class="hero-window-title">My Project — Brocode</span>
+          </div>
+          <div class="hero-window-body">
+            <div class="window-row active">
+              <span class="window-num">1</span>
+              <span class="window-comment">// Ask Brocode to plan your feature</span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">2</span>
+              <span><span class="window-keyword">@</span> <span class="window-accent">Add dark mode toggle to the navbar</span></span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">3</span>
+              <span><span class="window-keyword">@</span> <span class="window-accent">Fix cart page layout bug</span></span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">4</span>
+              <span><span class="window-keyword">@</span> <span class="window-accent">Setup Django REST API endpoints</span></span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">5</span>
+              <span class="window-blue">Brocode →</span>
+              <span class="window-purple"> Plan created: 3 files to update</span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">6</span>
+              <span class="window-blue">Brocode →</span>
+              <span class="window-green"> ✓ styles.css  ✓ navbar.tsx  ✓ types.d.ts</span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">7</span>
+              <span class="window-blue">Brocode →</span>
+              <span> Allow these changes? <span class="window-orange">[Approve]</span></span>
+            </div>
+            <div class="window-row">
+              <span class="window-num">8</span>
+              <span class="window-comment">// Press Enter to continue or Esc to stop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Three steps to AI-powered coding</h2>
+        <p class="section-subtitle">Set up once, code faster forever. Your models stay on your hardware.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">
+            <span class="step-num">01</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="8" rx="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2"/>
+              <circle cx="6" cy="6" r="1" fill="currentColor"/>
+              <circle cx="6" cy="18" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Install Brocode Server</h3>
+          <p class="step-desc">Run the server on your GPU-enabled PC. It manages AI models and handles encrypted connections from your laptops.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">
+            <span class="step-num">02</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Connect Your Laptop</h3>
+          <p class="step-desc">Install Brocode on your laptop, paste the connection code, and you're connected over an encrypted link. No cloud involved.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">
+            <span class="step-num">03</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Plan, Build & Ship</h3>
+          <p class="step-desc">Describe what you want, review the plan, approve each change. Use live preview to click and fix UI issues directly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture Diagram -->
+  <section class="section architecture" id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Local-first by design</h2>
+        <p class="section-subtitle">Your code, your models, your hardware. Nothing leaves your machine.</p>
+      </div>
+      <div class="arch-diagram">
+        <div class="arch-card">
+          <div class="arch-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <div class="arch-label">Laptop</div>
+          <div class="arch-detail">Brocode Client</div>
+          <div class="arch-detail--small">Your project files</div>
+        </div>
+        <div class="arch-connection">
+          <div class="arch-line">
+            <svg viewBox="0 0 100 20" fill="none">
+              <line x1="0" y1="10" x2="100" y2="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+            </svg>
+          </div>
+          <span class="arch-lock">encrypted connection</span>
+        </div>
+        <div class="arch-card">
+          <div class="arch-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="8" rx="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2"/>
+              <circle cx="6" cy="6" r="1" fill="currentColor"/>
+              <circle cx="6" cy="18" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="arch-label">Model PC</div>
+          <div class="arch-detail">Brocode Server</div>
+          <div class="arch-detail--small">GPU-accelerated AI</div>
+        </div>
+        <div class="arch-connection">
+          <div class="arch-line">
+            <svg viewBox="0 0 100 20" fill="none">
+              <line x1="0" y1="10" x2="100" y2="10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+            </svg>
+          </div>
+          <span class="arch-lock">local loading</span>
+        </div>
+        <div class="arch-card arch-card--models">
+          <div class="arch-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="arch-label">Models</div>
+          <div class="arch-tags">
+            <span class="arch-tag">Qwen4</span>
+            <span class="arch-tag">Qwen3.6</span>
+            <span class="arch-tag">GPT-OSS</span>
+            <span class="arch-tag">Gemma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Everything you need to build faster</h2>
+        <p class="section-subtitle">From plan to production, Brocode covers every step of the coding workflow.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Plan First, Build Later</h3>
+          <p class="feature-desc">Ask Brocode to analyze your project and draft a plan. Review it before any changes are made.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Approved Changes</h3>
+          <p class="feature-desc">Every edit and command waits for your approval. See diffs inline before they're applied.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Live Preview & Click-to-Fix</h3>
+          <p class="feature-desc">Preview your web app inside Brocode. Click any element, describe what to change, and let AI fix it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"/>
+              <line x1="12" y1="19" x2="20" y2="19"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Built-in Terminal</h3>
+          <p class="feature-desc">Run commands, start your app, run tests — all from within Brocode. Each project has its own terminal.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Custom Skills</h3>
+          <p class="feature-desc">Teach Brocode your project's conventions. Add skills from Git or create your own with /new-skill.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M9 11V6a3 3 0 0 1 6 0v5"/>
+              <circle cx="12" cy="16" r="1"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Secure & Private</h3>
+          <p class="feature-desc">Models run locally on your GPU. Connections are encrypted. Your code never touches a cloud server.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots / Preview -->
+  <section class="section screenshots" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">See it in action</h2>
+        <p class="section-subtitle">A three-panel workspace designed for focus and productivity.</p>
+      </div>
+      <div class="mockup-container">
+        <div class="mockup-window">
+          <div class="mockup-header">
+            <div class="mockup-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mockup-title">Brocode — My Web App</span>
+            <div class="mockup-controls">
+              <span class="mockup-mode">Plan</span>
+              <span class="mockup-mode-active">Build</span>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-sidebar">
+              <div class="mockup-sidebar-section">
+                <div class="mockup-project">
+                  <span>📁</span>
+                  <span>My Web App</span>
+                </div>
+              </div>
+              <div class="mockup-sidebar-section">
+                <div class="mockup-conv mockup-conv-active">
+                  <span class="conv-dot"></span>
+                  Add dark mode to navbar
+                </div>
+                <div class="mockup-conv">
+                  <span class="conv-dot"></span>
+                  Fix cart page layout
+                </div>
+                <div class="mockup-conv">
+                  <span class="conv-dot"></span>
+                  Setup Django REST API
+                </div>
+              </div>
+            </div>
+            <div class="mockup-conversation">
+              <div class="conv-bubble conv-bubble-user">
+                Add a dark mode toggle to the navbar.
+              </div>
+              <div class="conv-bubble conv-bubble-ai">
+                <div class="conv-ai-header">
+                  <span class="conv-ai-label">Brocode →</span>
+                  <span class="conv-ai-model">Qwen4</span>
+                </div>
+                <p class="conv-ai-text">I'll make three changes:<br>1. Add <code>.dark</code> class to <code>navbar.tsx</code><br>2. Add dark mode styles to <code>styles.css</code><br>3. Add type definition to <code>types.d.ts</code></p>
+                <div class="conv-action">
+                  <button class="btn-allow">Allow Changes</button>
+                </div>
+              </div>
+              <div class="conv-bubble conv-bubble-user">
+                Yes, also add a moon icon to the toggle.
+              </div>
+            </div>
+            <div class="mockup-files">
+              <div class="files-tabs">
+                <span class="file-tab file-tab-active">navbar.tsx</span>
+                <span class="file-tab">styles.css</span>
+                <span class="file-tab">types.d.ts</span>
+              </div>
+              <div class="file-content">
+                <div class="code-line file-added">
+                  <span class="diff-add">+</span>
+                  <span>const [dark, setDark] = useState(false);</span>
+                </div>
+                <div class="code-line">
+                  <span>&nbsp;</span>
+                </div>
+                <div class="code-line file-added">
+                  <span class="diff-add">+</span>
+                  <span>&lt;MoonIcon onClick={() => setDark(!dark)}/&gt;</span>
+                </div>
+              </div>
+              <div class="files-bottom-tabs">
+                <span class="files-bottom-tab files-bottom-tab-active">Changes</span>
+                <span class="files-bottom-tab">Terminal</span>
+                <span class="files-bottom-tab">Preview</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Start -->
+  <section class="section quickstart" id="start">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get running in minutes</h2>
+        <p class="section-subtitle">Four simple steps to start coding with AI.</p>
+      </div>
+      <div class="quickstart-grid">
+        <div class="quickstart-card">
+          <div class="quickstart-step">1</div>
+          <div class="quickstart-content">
+            <h3>Install Brocode Server</h3>
+            <p>Run <code>Brocode-Server-Setup-0.3.0.exe</code> on your GPU PC. Open it — the top should say "Running".</p>
+          </div>
+        </div>
+        <div class="quickstart-card">
+          <div class="quickstart-step">2</div>
+          <div class="quickstart-content">
+            <h3>Add Your Laptop</h3>
+            <p>In Brocode Server, type a name and choose <strong>Add laptop</strong>. Copy the connection code.</p>
+          </div>
+        </div>
+        <div class="quickstart-card">
+          <div class="quickstart-step">3</div>
+          <div class="quickstart-content">
+            <h3>Install Brocode</h3>
+            <p>Run <code>Brocode-Setup-0.4.0.exe</code> on your laptop, paste the code, and choose <strong>Connect</strong>.</p>
+          </div>
+        </div>
+        <div class="quickstart-card">
+          <div class="quickstart-step">4</div>
+          <div class="quickstart-content">
+            <h3>Start Coding</h3>
+            <p>Open a folder, choose <strong>Plan</strong>, describe what you want, then <strong>Build this plan</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="quickstart-cta">
+        <div class="quickstart-downloads">
+          <a href="#" class="download-option download-server">
+            <div class="download-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2"/>
+                <rect x="2" y="14" width="20" height="8" rx="2"/>
+                <circle cx="6" cy="6" r="1" fill="currentColor"/>
+                <circle cx="6" cy="18" r="1" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="download-info">
+              <span class="download-name">Brocode Server</span>
+              <span class="download-meta">For your model PC · v0.3.0</span>
+            </div>
+            <span class="download-action">Download</span>
+          </a>
+          <a href="#" class="download-option download-client">
+            <div class="download-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <div class="download-info">
+              <span class="download-name">Brocode</span>
+              <span class="download-meta">For your laptop · v0.4.0</span>
+            </div>
+            <span class="download-action">Download</span>
+          </a>
+        </div>
+        <p class="quickstart-note">Windows · GPU-enabled model PC required</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            Does Brocode send my code to the cloud?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>No. All AI models run locally on your own hardware. Your project files stay on your laptop; only the context needed for responses is sent over an encrypted connection to your own model PC.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What AI models are supported?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Brocode supports Qwen4 (best for coding), Qwen3.6 (quick edits), gpt-oss, and Gemma 4 (explanations and writing). You choose which model to load at any time.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need a dedicated GPU?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, the "model PC" needs a GPU to run AI models efficiently. Your laptop does not need a GPU — it connects to the model PC over the network.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Is Brocode free?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Brocode includes the OpenCode engine (MIT license). Check the official website or repository for the latest licensing details.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What frameworks are supported?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Brocode works with any project folder. It supports React, Vue, Next.js, Django, Laravel, and plain HTML/CSS/JS. Just open the folder and start coding.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I use multiple laptops?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. You can connect as many laptops as you like, each with its own connection code. They share the model PC's GPU, so requests take turns when multiple laptops are active.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+              <rect width="256" height="256" rx="56" fill="#17181C"/>
+              <path d="M60 58h136a20 20 0 0 1 20 20v82a20 20 0 0 1-20 20h-66l-40 34v-34H60a20 20 0 0 1-20-20V78a20 20 0 0 1 20-20z" fill="#F5B83D"/>
+              <path d="M84 94l28 25-28 25" fill="none" stroke="#17181C" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M130 146h42" stroke="#17181C" stroke-width="17" stroke-linecap="round"/>
+            </svg>
+            <span>Brocode</span>
+          </a>
+          <p class="footer-tagline">Your local coding agent.<br>No cloud. No compromises.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#start">Download</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <a href="#">Documentation</a>
+            <a href="#">User Guide</a>
+            <a href="#">API Reference</a>
+            <a href="#">GitHub</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a href="#">License (MIT)</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Brocode. Includes OpenCode engine (MIT license).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js?v=2"></script>
+</body>
+</html>
